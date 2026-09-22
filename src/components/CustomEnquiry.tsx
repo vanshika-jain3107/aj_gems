@@ -1,4 +1,4 @@
-import { MessageCircle, Sparkles } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import { buildEnquiryWhatsAppMessage, buildWhatsAppLink } from "@/lib/whatsapp";
 
 export default function CustomEnquiry() {
@@ -9,10 +9,6 @@ export default function CustomEnquiry() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-gold/5 via-transparent to-transparent pointer-events-none" />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-        <div className="inline-flex items-center justify-center p-3 rounded-full bg-black/60 border border-gold/30 text-gold mb-6">
-          <Sparkles className="w-6 h-6" />
-        </div>
-
         <h2 className="font-serif text-3xl sm:text-4xl text-white font-light tracking-wide mb-4">
           Can&rsquo;t find what you&rsquo;re looking for?
         </h2>

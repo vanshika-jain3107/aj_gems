@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Raleway } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import StickyEnquiryBar from "@/components/StickyEnquiryBar";
 import Footer from "@/components/Footer";
 import FloatingWhatsAppButton from "@/components/FloatingWhatsAppButton";
 
@@ -72,6 +73,7 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <Navbar />
+        <StickyEnquiryBar />
         <div className="flex-1 flex flex-col">{children}</div>
         <Footer />
         <FloatingWhatsAppButton />

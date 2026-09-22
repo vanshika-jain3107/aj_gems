@@ -1,18 +1,19 @@
 import Hero from "@/components/Hero";
-import TrustStrip from "@/components/TrustStrip";
+import CustomEnquiry from "@/components/CustomEnquiry";
 import CategoriesGrid from "@/components/CategoriesGrid";
+import TrustStrip from "@/components/TrustStrip";
 import FeaturedGemstones from "@/components/FeaturedGemstones";
 import WhyAJGems from "@/components/WhyAJGems";
 import HowItWorks from "@/components/HowItWorks";
 import About from "@/components/About";
 import FAQ from "@/components/FAQ";
-import CustomEnquiry from "@/components/CustomEnquiry";
 import Location from "@/components/Location";
 
 export default function Home() {
   return (
     <main className="flex-1 flex flex-col bg-black">
       <Hero />
+      <CustomEnquiry />
       <CategoriesGrid />
       <TrustStrip />
       <FeaturedGemstones />
@@ -20,7 +21,6 @@ export default function Home() {
       <HowItWorks />
       <About />
       <FAQ />
-      <CustomEnquiry />
       <Location />
     </main>
   );

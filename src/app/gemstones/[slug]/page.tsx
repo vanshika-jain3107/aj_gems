@@ -7,6 +7,7 @@ import {
   buildProductWhatsAppMessage,
   buildPhotosWhatsAppMessage,
   buildVideoWhatsAppMessage,
+  buildEnquiryWhatsAppMessage,
   buildWhatsAppLink,
 } from "@/lib/whatsapp";
 import ProductImageGallery from "@/components/ProductImageGallery";
@@ -126,6 +127,7 @@ export default async function DynamicGemstonePage({ params }: DynamicPageProps) 
   const askPriceUrl = buildWhatsAppLink(buildProductWhatsAppMessage(gem.name));
   const requestPhotosUrl = buildWhatsAppLink(buildPhotosWhatsAppMessage(gem.name));
   const requestVideoUrl = buildWhatsAppLink(buildVideoWhatsAppMessage(gem.name));
+  const customEnquiryUrl = buildWhatsAppLink(buildEnquiryWhatsAppMessage());
 
   const specFields = [
     { label: "Category / Type", value: gem.category },
@@ -191,7 +193,7 @@ export default async function DynamicGemstonePage({ params }: DynamicPageProps) 
               </div>
             </div>
 
-            {/* Three WhatsApp CTAs */}
+            {/* Four WhatsApp CTAs */}
             <div className="space-y-3 pt-2">
               <a
                 href={askPriceUrl}
@@ -224,6 +226,16 @@ export default async function DynamicGemstonePage({ params }: DynamicPageProps) 
                   <span>Request Video</span>
                 </a>
               </div>
+
+              <a
+                href={customEnquiryUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full flex items-center justify-center gap-3 bg-gold hover:bg-gold/90 text-black font-sans text-xs uppercase tracking-[0.2em] font-semibold px-6 py-4 rounded-sm transition-all duration-300 shadow-[0_4px_20px_rgba(201,164,92,0.25)]"
+              >
+                <MessageCircle className="w-4 h-4" />
+                <span>Send Custom Enquiry</span>
+              </a>
             </div>
           </div>
         </div>
