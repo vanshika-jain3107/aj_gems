@@ -13,8 +13,8 @@ export default function Home() {
   return (
     <main className="flex-1 flex flex-col bg-black">
       <Hero />
-      <CustomEnquiry />
       <CategoriesGrid />
+      <CustomEnquiry />
       <TrustStrip />
       <FeaturedGemstones />
       <WhyAJGems />

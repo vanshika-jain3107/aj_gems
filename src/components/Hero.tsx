@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section className="relative w-full bg-black overflow-hidden border-b border-gold/10">
       {/* Mobile Hero View (screen size < sm) */}
-      <div className="block sm:hidden relative w-full aspect-[4/3] min-h-[260px]">
+      <div className="block sm:hidden relative w-full aspect-[3/4] min-h-[420px]">
         <Image
           src="/images/hero-banner-mobile.webp"
           alt="AJ Gems — Authentic Stones, Genuine Trust"
